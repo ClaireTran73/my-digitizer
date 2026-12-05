@@ -1,0 +1,23 @@
+[project]
+name = "my-digitizer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ClaireTran73", email = "c73tran@uwaterloo.ca" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "streamlit>=1.68.0",
+    "streamlit-image-coordinates>=0.4.1",
+]
+
+[project.scripts]
+my-digitizer = "my_digitizer:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
